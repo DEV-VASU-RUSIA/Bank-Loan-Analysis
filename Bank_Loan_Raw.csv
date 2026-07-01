@@ -1,0 +1,206 @@
+Loan_ID,Customer_Name,Gender,Age,Region,Loan_Purpose,Customer_Category,Application_Date,Loan_Status,Funded_Amount,Amount_Received,Credit_Score,Annual_Income,Loan_Term_Months
+LN001,Neha Sharma,Female,36,South,Car,Business Owner,2025-06-13,Approved,795000.0,110000,766,380000,12
+LN002,Rohan Gupta,Male,56,South,Personal,Self-Employed,2025-01-24,Approved,850000.0,355000,553,700000,72
+LN003,Vikas Singh,Male,34,East,Home,Salaried,2025-04-19,Approved,555000.0,440000,685,410000,72
+LN004,Neha Yadav,Male,56,East,Personal,Self-Employed,2025-04-28,Closed,1000000.0,85000,573,1990000,24
+LN005,Amit Gupta,Male,45,East,Business,Business Owner,2025-03-16,Rejected,305000.0,470000,731,830000,72
+LN006,Amit Tiwari,Male,55,,Car,Self-Employed,2025-03-10,Approved,915000.0,880000,835,860000,72
+LN007,Priya Gupta,Male,41,West,Education,Salaried,2025-03-25,Approved,825000.0,915000,711,840000,72
+LN008,Mohit Mishra,Male,37,South,Car,Business Owner,2025-05-08,Closed,435000.0,955000,849,1390000,60
+LN009,Kriti Gupta,Male,53,West,Home,Salaried,2025-04-13,Default,295000.0,800000,631,1380000,60
+LN010,Mohit Yadav,Female,54,East,Personal,Salaried,2025-01-17,Rejected,245000.0,870000,824,980000,72
+LN011,Neha Singh,Female,31,West,Home,Business Owner,2025-03-29,Default,435000.0,640000,641,1590000,12
+LN012,Pooja Kumar,Male,30,East,Car,Business Owner,2025-06-10,Default,775000.0,0,715,1550000,12
+LN013,Kriti Singh,Male,24,South,Personal,Salaried,2025-01-29,Approved,,85000,822,620000,24
+LN014,Aisha Kumar,Male,37,West,Car,Business Owner,2025-06-18,Rejected,980000.0,255000,709,1320000,72
+LN015,Kriti Mishra,Female,28,South,Car,Salaried,2025-06-16,Approved,850000.0,705000,667,1800000,24
+LN016,Amit Sharma,Male,25,North,Education,Salaried,2025-01-02,Closed,455000.0,855000,798,840000,60
+LN017,Aisha Gupta,Female,47,South,Home,Salaried,2025-02-03,Rejected,550000.0,540000,760,1490000,72
+LN018,Neha Sharma,Female,42,North,Car,Salaried,2025-01-14,Approved,670000.0,175000,766,760000,36
+LN019,Sneha Verma,Female,56,North,Home,Business Owner,2025-04-29,Default,115000.0,115000,671,720000,48
+LN020,Aisha Gupta,Female,24,South,Business,Salaried,2025-05-05,Default,435000.0,1000000,782,1030000,48
+LN021,Aisha Patel,Male,39,South,,Business Owner,2025-06-28,Rejected,175000.0,955000,710,440000,12
+LN022,Aisha Kumar,Male,24,North,Car,Salaried,2025-05-30,Closed,960000.0,300000,756,600000,60
+LN023,Priya Tiwari,Male,47,East,Education,Salaried,2025-03-05,Rejected,500000.0,305000,685,1310000,24
+LN024,Pooja Mishra,Female,25,North,Business,Business Owner,2025-06-21,Default,225000.0,90000,825,840000,60
+LN025,Karan Jain,Male,36,East,Education,Salaried,2025-03-09,Approved,795000.0,900000,704,1860000,72
+LN026,Rahul Kumar,Female,27,South,Education,Salaried,2025-05-16,Default,805000.0,195000,689,1020000,60
+LN027,Vikas Gupta,Female,53,West,Education,Salaried,2025-02-23,Approved,640000.0,350000,572,300000,36
+LN028,Arjun Patel,Female,56,West,Personal,Salaried,2025-02-03,Approved,980000.0,190000,829,390000,36
+LN029,Karan Yadav,Male,23,East,Education,Salaried,2025-05-30,Default,365000.0,870000,677,2000000,12
+LN030,Simran Tiwari,Male,36,South,Car,Self-Employed,2025-04-01,Approved,525000.0,1000000,760,930000,36
+LN031,Neha Yadav,Male,51,north,Car,Self-Employed,2025-02-10,Approved,390000.0,285000,562,1980000,24
+LN032,Vikas Singh,Male,38,East,Personal,Self-Employed,2025-04-13,Rejected,785000.0,420000,564,590000,36
+LN033,Arjun Sharma,Male,59,West,Education,Business Owner,2025-02-15,Rejected,655000.0,775000,811,590000,48
+LN034,Rohan Singh,Male,48,North,Personal,Business Owner,2025-05-28,Rejected,955000.0,250000,736,1400000,12
+LN035,Vikas Tiwari,Female,28,East,Personal,Self-Employed,2025-06-20,Rejected,515000.0,515000,701,1710000,24
+LN036,Simran Yadav,Male,60,East,Business,Business Owner,2025-02-19,Rejected,485000.0,365000,657,1400000,60
+LN037,Vikas Mishra,Female,49,South,Personal,Self-Employed,2025-06-05,Rejected,315000.0,840000,593,1020000,60
+LN038,Vikas Verma,Male,40,South,Car,Salaried,2025-06-19,Approved,410000.0,605000,587,1460000,48
+LN039,Rohan Yadav,Female,46,South,Car,Business Owner,2025-06-11,Rejected,235000.0,995000,767,860000,24
+LN040,Nikhil Sharma,Male,28,West,Car,Self-Employed,2025-06-28,Rejected,815000.0,760000,712,1430000,60
+LN041,Simran Kumar,Female,31,NORTH,Business,Self-Employed,2025-05-10,Rejected,915000.0,350000,816,1540000,72
+LN042,Arjun Mishra,Male,39,South,Education,Self-Employed,2025-03-03,Approved,790000.0,100000,620,680000,24
+LN043,Karan Gupta,Male,47,West,Education,Business Owner,2025-04-09,Closed,175000.0,260000,765,1290000,60
+LN044,Rahul Tiwari,Female,51,North,Education,Self-Employed,2025-06-28,Rejected,635000.0,685000,829,1840000,24
+LN045,Sneha Singh,Female,52,North,Business,Self-Employed,2025-05-05,Rejected,615000.0,925000,634,1490000,24
+LN046,Rahul Yadav,Male,26,West,Car,Self-Employed,2025-06-09,Approved,430000.0,485000,717,840000,48
+LN047,Vikas Yadav,Female,47,East,Home,Self-Employed,2025-03-25,Approved,790000.0,65000,729,870000,72
+LN048,Priya Sharma,Male,33,North,Personal,Salaried,2025-01-18,Approved,705000.0,855000,608,1740000,24
+LN049,Arjun Jain,Male,59,North,Car,Self-Employed,2025-04-30,Approved,130000.0,395000,844,1260000,48
+LN050,Amit Tiwari,Male,27,East,Personal,Salaried,2025-02-20,Rejected,820000.0,1000000,571,1180000,60
+LN051,Kriti Verma,Female,21,West,Business,Salaried,2025-04-20,Approved,560000.0,810000,785,690000,48
+LN052,Arjun Tiwari,Female,50,West,Personal,Self-Employed,2025-02-15,Approved,410000.0,110000,692,1450000,24
+LN053,Mohit Jain,Male,52,East,Car,Self-Employed,2025-04-29,Approved,430000.0,435000,693,1820000,72
+LN054,Rahul Kumar,Male,26,South,Business,Self-Employed,2025-03-12,Closed,405000.0,880000,793,1950000,72
+LN055,Nikhil Sharma,Male,39,South,Business,Business Owner,2025-05-06,Approved,945000.0,740000,738,1510000,60
+LN056,Kriti Yadav,Female,43,West,Education,Self-Employed,2025-05-16,Approved,250000.0,920000,648,1100000,12
+LN057,Anjali Gupta,Male,51,East,Personal,Business Owner,2025-05-18,Closed,225000.0,245000,701,880000,36
+LN058,Pooja Sharma,Male,38,North,Home,Business Owner,2025-02-15,Approved,260000.0,815000,801,560000,12
+LN059,Pooja Mishra,Female,49,East,Car,Salaried,2025-05-27,Approved,710000.0,145000,583,1320000,48
+LN060,Priya Patel,Male,57,East,Home,Salaried,2025-01-19,Approved,630000.0,775000,665,1630000,48
+LN061,Nikhil Singh,Female,40,North,Personal,Business Owner,2025-04-26,Approved,365000.0,800000,658,970000,72
+LN062,Anjali Gupta,Male,56,North,Car,Salaried,2025-01-21,Approved,980000.0,760000,790,1040000,12
+LN063,Pooja Singh,Female,25,South,Education,Business Owner,2025-03-01,Closed,350000.0,540000,608,1690000,24
+LN064,Karan Singh,Male,25,North,Car,Self-Employed,2025-06-15,Closed,825000.0,365000,774,610000,48
+LN065,Pooja Yadav,Female,53,West,Business,Salaried,2025-06-26,Closed,650000.0,940000,715,1840000,36
+LN066,Amit Gupta,Male,38,North,Car,Self-Employed,2025-01-07,Closed,665000.0,355000,642,1790000,48
+LN067,Aisha Verma,Female,43,West,Education,Self-Employed,2025-06-12,Rejected,305000.0,420000,760,1560000,36
+LN068,Mohit Kumar,Male,50,North,Education,Self-Employed,2025-06-19,Approved,615000.0,655000,550,1980000,60
+LN069,Simran Sharma,Male,54,East,Personal,Self-Employed,2025-04-29,Closed,165000.0,260000,686,1700000,24
+LN070,Nikhil Mishra,Male,22,South,Car,Self-Employed,2025-03-15,Closed,805000.0,520000,597,870000,12
+LN071,Neha Patel,Female,39,East,Business,Self-Employed,2025-04-29,Default,410000.0,580000,832,670000,48
+LN072,Karan Verma,Female,47,East,Personal,Self-Employed,2025-02-18,Rejected,460000.0,925000,702,1800000,60
+LN073,Aisha Patel,Female,55,West,Education,Self-Employed,2025-06-18,Closed,795000.0,480000,783,1120000,24
+LN074,Sneha Tiwari,Female,35,West,Home,Self-Employed,2025-06-28,Rejected,1000000.0,485000,747,1990000,72
+LN075,Aisha Sharma,Male,53,East,Home,Self-Employed,2025-02-08,Approved,680000.0,15000,623,1340000,72
+LN076,Amit Mishra,Female,42,West,Home,Self-Employed,2025-02-09,Default,780000.0,485000,712,1900000,72
+LN077,Priya Tiwari,Male,36,East,Car,Business Owner,2025-05-05,Approved,225000.0,970000,601,1430000,24
+LN078,Pooja Sharma,Male,41,North,Education,Self-Employed,2025-06-27,Approved,285000.0,310000,821,1350000,60
+LN079,Anjali Patel,Male,26,West,Personal,Business Owner,2025-06-24,Approved,845000.0,180000,668,1480000,72
+LN080,Nikhil Singh,Male,50,East,Personal,Salaried,2025-03-07,Approved,540000.0,750000,703,1930000,48
+LN081,Arjun Mishra,Female,33,West,Business,Salaried,2025-06-26,Approved,830000.0,455000,844,1050000,72
+LN082,Rahul Yadav,Female,21,North,Personal,Business Owner,2025-03-17,Closed,465000.0,990000,667,1850000,36
+LN083,Rohan Tiwari,Female,29,North,Home,Self-Employed,2025-02-26,Rejected,140000.0,740000,736,630000,12
+LN084,Vikas Yadav,Male,33,South,Personal,Self-Employed,2025-03-17,Closed,445000.0,210000,681,1530000,36
+LN085,Neha Mishra,Male,30,South,Business,Business Owner,2025-03-28,Approved,605000.0,15000,685,1670000,12
+LN086,Kriti Singh,Female,44,North,Car,Self-Employed,2025-04-27,Approved,815000.0,415000,663,1950000,12
+LN087,Nikhil Singh,Female,28,South,Home,Salaried,2025-06-12,Approved,730000.0,145000,599,900000,60
+LN088,Mohit Mishra,Female,55,West,Personal,Business Owner,2025-02-04,Rejected,630000.0,835000,600,1550000,60
+LN089,Arjun Sharma,Female,34,West,Business,Salaried,2025-04-15,Default,225000.0,875000,738,1690000,72
+LN090,Priya Yadav,Female,33,North,Business,Salaried,2025-04-02,Rejected,920000.0,815000,560,420000,36
+LN091,Karan Tiwari,Male,25,South,Personal,Salaried,2025-03-04,Rejected,395000.0,420000,625,1820000,12
+LN092,Karan Patel,Female,32,North,Home,Salaried,2025-03-12,Approved,400000.0,750000,715,340000,24
+LN093,Priya Patel,Female,54,North,Home,Self-Employed,2025-03-09,Approved,560000.0,655000,605,1450000,60
+LN094,Priya Kumar,Female,50,North,Home,Self-Employed,2025-02-26,Rejected,645000.0,875000,605,1550000,72
+LN095,Amit Verma,Female,59,South,Home,Salaried,2025-04-24,Approved,910000.0,745000,830,1130000,48
+LN096,Pooja Mishra,Female,27,North,Personal,Business Owner,2025-06-02,Default,650000.0,575000,666,1350000,36
+LN097,Mohit Yadav,Male,41,West,Education,Business Owner,2025-04-27,Approved,295000.0,875000,792,470000,12
+LN098,Amit Yadav,Male,44,South,Personal,Salaried,2025-01-22,Closed,815000.0,715000,718,610000,48
+LN099,Simran Sharma,Female,59,East,Education,Salaried,2025-04-01,Closed,370000.0,195000,796,870000,12
+LN100,Kriti Verma,Female,57,South,Business,Business Owner,2025-03-31,Default,895000.0,785000,835,360000,60
+LN101,Arjun Sharma,Male,38,East,Education,Self-Employed,2025-06-18,Approved,280000.0,720000,755,470000,24
+LN102,Rahul Verma,Male,45,West,Business,Self-Employed,2025-06-12,Approved,495000.0,920000,716,1750000,60
+LN103,Priya Patel,Male,60,North,Home,Self-Employed,2025-01-22,Approved,640000.0,620000,776,1360000,36
+LN104,Neha Jain,Female,28,East,Personal,Self-Employed,2025-02-25,Closed,490000.0,55000,662,1310000,60
+LN105,Rahul Gupta,Female,34,South,Education,Self-Employed,2025-01-15,Approved,105000.0,635000,770,740000,24
+LN106,Sneha Kumar,Female,25,West,Home,Self-Employed,2025-04-08,Approved,195000.0,400000,844,1390000,60
+LN107,Simran Singh,Male,46,North,Education,Salaried,2025-04-14,Rejected,890000.0,585000,735,520000,48
+LN108,Sneha Yadav,Female,54,North,Business,Self-Employed,2025-01-28,Rejected,380000.0,425000,636,490000,60
+LN109,Neha Kumar,Male,43,East,Car,Salaried,2025-06-12,Approved,425000.0,250000,638,1840000,24
+LN110,Amit Patel,Female,50,West,Personal,Business Owner,2025-06-17,Closed,895000.0,410000,711,680000,48
+LN111,Aisha Mishra,Female,38,North,Education,Business Owner,2025-01-18,Approved,690000.0,575000,569,440000,36
+LN112,Amit Verma,Female,50,North,Business,Business Owner,2025-03-15,Rejected,510000.0,770000,793,1580000,24
+LN113,Nikhil Verma,Female,26,South,Home,Salaried,2025-01-16,Rejected,660000.0,670000,817,1860000,24
+LN114,Kriti Singh,Female,47,East,Personal,Salaried,2025-04-04,Rejected,925000.0,425000,583,1140000,12
+LN115,Mohit Singh,Female,59,South,Education,Salaried,2025-05-23,Closed,280000.0,445000,708,1970000,72
+LN116,Mohit Patel,Male,40,West,Education,Salaried,2025-06-19,Rejected,975000.0,670000,597,1950000,72
+LN117,Kriti Sharma,Female,40,South,Car,Self-Employed,2025-04-19,Default,720000.0,245000,665,650000,24
+LN118,Pooja Verma,Male,42,South,Personal,Self-Employed,2025-01-20,Approved,330000.0,885000,634,1420000,12
+LN119,Kriti Gupta,Female,60,East,Business,Salaried,2025-04-16,Closed,495000.0,1000000,790,790000,36
+LN120,Nikhil Mishra,Female,45,West,Car,Salaried,2025-06-23,Rejected,275000.0,320000,576,1940000,48
+LN121,Neha Kumar,Male,39,North,Car,Self-Employed,2025-04-06,Approved,755000.0,185000,773,530000,24
+LN122,Kriti Sharma,Female,24,West,Personal,Self-Employed,2025-04-26,Approved,200000.0,475000,664,370000,36
+LN123,Vikas Patel,Male,23,East,Business,Business Owner,2025-01-26,Rejected,1000000.0,600000,779,1870000,12
+LN124,Rahul Singh,Male,30,West,Home,Self-Employed,2025-01-21,Approved,255000.0,60000,672,1370000,72
+LN125,Nikhil Verma,Male,52,North,Personal,Business Owner,2025-06-09,Approved,280000.0,370000,769,300000,60
+LN126,Sneha Tiwari,Female,32,North,Personal,Self-Employed,2025-04-01,Approved,770000.0,695000,809,1590000,60
+LN127,Mohit Mishra,Male,45,East,Education,Business Owner,2025-01-06,Approved,185000.0,440000,673,1980000,72
+LN128,Vikas Patel,Male,43,East,Car,Business Owner,2025-01-27,Closed,990000.0,610000,643,640000,12
+LN129,Priya Singh,Male,23,South,Home,Self-Employed,2025-04-28,Default,755000.0,505000,828,1510000,36
+LN130,Rohan Singh,Female,24,East,Education,Salaried,2025-01-10,Rejected,655000.0,510000,775,1280000,36
+LN131,Aisha Mishra,Female,54,East,Home,Business Owner,2025-02-17,Approved,650000.0,770000,642,1690000,36
+LN132,Neha Verma,Female,39,East,Business,Business Owner,2025-03-24,Rejected,310000.0,880000,777,1190000,48
+LN133,Kriti Tiwari,Female,38,North,Home,Business Owner,2025-01-11,Closed,565000.0,655000,631,370000,24
+LN134,Nikhil Sharma,Male,25,South,Education,Self-Employed,2025-06-05,Approved,825000.0,40000,628,1450000,36
+LN135,Nikhil Verma,Male,54,East,Business,Self-Employed,2025-04-06,Closed,415000.0,145000,563,770000,48
+LN136,Mohit Kumar,Male,37,East,Business,Salaried,2025-05-13,Default,465000.0,885000,801,810000,12
+LN137,Amit Mishra,Male,49,North,Education,Business Owner,2025-02-04,Approved,180000.0,700000,827,1040000,36
+LN138,Anjali Jain,Male,28,South,Car,Salaried,2025-02-10,Rejected,130000.0,460000,833,1760000,36
+LN139,Karan Tiwari,Male,25,East,Business,Business Owner,2025-04-30,Rejected,770000.0,525000,759,1770000,12
+LN140,Vikas Verma,Female,50,East,Car,Business Owner,2025-02-02,Closed,330000.0,980000,616,1400000,60
+LN141,Neha Kumar,Male,40,South,Car,Self-Employed,2025-01-15,Default,385000.0,440000,815,1020000,12
+LN142,Rohan Kumar,Female,29,East,Personal,Business Owner,2025-03-06,Approved,920000.0,215000,847,690000,24
+LN143,Vikas Tiwari,Male,22,North,Home,Business Owner,2025-06-18,Rejected,435000.0,830000,657,1760000,48
+LN144,Rahul Mishra,Female,40,West,Car,Business Owner,2025-06-08,Approved,680000.0,90000,580,700000,48
+LN145,Aisha Mishra,Male,42,South,Education,Business Owner,2025-04-17,Approved,540000.0,510000,616,1240000,60
+LN146,Neha Jain,Male,50,North,Education,Self-Employed,2025-05-24,Approved,220000.0,60000,698,1280000,60
+LN147,Sneha Patel,Female,57,East,Car,Salaried,2025-04-18,Closed,755000.0,595000,805,1080000,48
+LN148,Amit Yadav,Female,36,South,Personal,Self-Employed,2025-01-06,Approved,460000.0,630000,790,1030000,60
+LN149,Neha Yadav,Male,37,East,Business,Self-Employed,2025-01-03,Approved,165000.0,725000,837,790000,36
+LN150,Pooja Verma,Female,53,West,Personal,Self-Employed,2025-05-22,Rejected,895000.0,870000,610,620000,12
+LN151,Kriti Jain,Female,30,South,Personal,Business Owner,2025-04-11,Approved,150000.0,55000,569,650000,72
+LN152,Aisha Kumar,Female,30,South,Education,Business Owner,2025-03-27,Approved,600000.0,785000,703,1810000,36
+LN153,Aisha Tiwari,Female,51,North,Education,Self-Employed,2025-05-10,Rejected,630000.0,745000,707,1910000,12
+LN154,Aisha Singh,Male,24,West,Car,Business Owner,2025-06-02,Closed,890000.0,990000,744,670000,72
+LN155,Priya Tiwari,Male,33,North,Business,Self-Employed,2025-03-04,Approved,625000.0,880000,654,1350000,60
+LN156,Aisha Sharma,Male,54,South,Personal,Self-Employed,2025-06-06,Default,710000.0,670000,742,1100000,24
+LN157,Vikas Kumar,Female,37,West,Car,Salaried,2025-04-28,Approved,480000.0,285000,702,1030000,72
+LN158,Aisha Jain,Female,43,East,Education,Salaried,2025-02-23,Closed,795000.0,485000,752,1180000,24
+LN159,Priya Singh,Male,43,West,Education,Business Owner,2025-03-16,Closed,355000.0,685000,688,1730000,72
+LN160,Karan Verma,Male,36,North,Personal,Salaried,2025-03-11,Closed,165000.0,125000,761,1140000,72
+LN161,Neha Patel,Male,56,South,Business,Business Owner,2025-05-01,Default,705000.0,610000,652,1030000,36
+LN162,Priya Verma,Male,55,North,Car,Self-Employed,2025-03-15,Default,325000.0,45000,753,1560000,24
+LN163,Priya Sharma,Female,57,North,Education,Self-Employed,2025-03-16,Closed,920000.0,695000,818,1560000,24
+LN164,Nikhil Singh,Male,28,East,Car,Business Owner,2025-05-10,Closed,425000.0,915000,645,330000,72
+LN165,Pooja Tiwari,Male,32,West,Business,Business Owner,2025-03-28,Approved,610000.0,855000,598,770000,24
+LN166,Vikas Gupta,Male,37,West,Car,Self-Employed,2025-05-03,Rejected,520000.0,385000,848,1760000,12
+LN167,Kriti Gupta,Male,28,West,Education,Salaried,2025-03-08,Approved,740000.0,900000,709,600000,72
+LN168,Kriti Tiwari,Male,35,South,Business,Salaried,2025-03-17,Closed,875000.0,475000,762,1700000,48
+LN169,Rohan Gupta,Male,54,West,Personal,Business Owner,2025-05-18,Approved,820000.0,140000,581,1700000,60
+LN170,Karan Patel,Female,54,West,Home,Business Owner,2025-02-21,Approved,845000.0,625000,596,1600000,48
+LN171,Nikhil Patel,Female,50,North,Personal,Self-Employed,2025-01-15,Rejected,490000.0,925000,561,1310000,36
+LN172,Rohan Tiwari,Male,23,West,Education,Business Owner,2025-01-01,Approved,175000.0,85000,791,380000,36
+LN173,Anjali Patel,Female,44,West,Business,Self-Employed,2025-04-15,Approved,970000.0,845000,826,640000,72
+LN174,Neha Patel,Female,54,South,Car,Salaried,2025-03-31,Rejected,480000.0,590000,828,1380000,60
+LN175,Sneha Gupta,Female,43,South,Education,Salaried,2025-04-08,Default,240000.0,40000,764,1870000,12
+LN176,Rohan Verma,Male,59,North,Business,Business Owner,2025-03-03,Rejected,160000.0,310000,572,1320000,48
+LN177,Rohan Sharma,Male,53,East,Car,Business Owner,2025-03-01,Closed,835000.0,765000,714,900000,36
+LN178,Sneha Yadav,Female,38,North,Personal,Business Owner,2025-02-06,Default,320000.0,800000,768,1720000,48
+LN179,Kriti Yadav,Female,47,West,Car,Self-Employed,2025-01-13,Approved,785000.0,605000,673,870000,36
+LN180,Nikhil Sharma,Female,47,South,Business,Salaried,2025-02-06,Approved,520000.0,825000,590,1450000,36
+LN181,Rohan Sharma,Female,45,North,Home,Salaried,2025-01-24,Rejected,850000.0,925000,836,850000,48
+LN182,Vikas Singh,Male,34,South,Home,Business Owner,2025-02-23,Default,710000.0,310000,654,1310000,24
+LN183,Vikas Singh,Female,50,East,Education,Self-Employed,2025-05-22,Approved,735000.0,595000,600,1500000,36
+LN184,Kriti Jain,Female,23,South,Car,Salaried,2025-02-22,Approved,845000.0,740000,763,1050000,24
+LN185,Vikas Gupta,Female,57,South,Business,Business Owner,2025-02-20,Rejected,975000.0,430000,681,1550000,72
+LN186,Aisha Mishra,Male,43,South,Car,Business Owner,2025-06-14,Closed,335000.0,690000,580,1640000,12
+LN187,Priya Sharma,Female,29,South,Home,Business Owner,2025-01-20,Approved,375000.0,645000,783,1250000,12
+LN188,Aisha Mishra,Male,21,West,Home,Salaried,2025-06-08,Closed,450000.0,685000,696,340000,60
+LN189,Simran Patel,Male,27,South,Car,Salaried,2025-06-28,Closed,420000.0,450000,686,1310000,12
+LN190,Mohit Mishra,Male,35,East,Home,Business Owner,2025-04-06,Default,930000.0,970000,566,530000,48
+LN191,Mohit Kumar,Female,24,North,Car,Salaried,2025-04-08,Closed,655000.0,825000,719,1740000,12
+LN192,Priya Gupta,Male,57,West,Education,Salaried,2025-05-16,Default,975000.0,355000,828,1740000,72
+LN193,Anjali Jain,Male,34,South,Business,Salaried,2025-01-09,Approved,820000.0,305000,840,1290000,72
+LN194,Vikas Yadav,Male,26,East,Home,Salaried,2025-05-19,Approved,195000.0,435000,753,1130000,12
+LN195,Arjun Mishra,Female,35,East,Personal,Self-Employed,2025-06-12,Approved,970000.0,745000,744,510000,60
+LN196,Sneha Verma,Male,38,South,Business,Business Owner,2025-03-17,Rejected,295000.0,945000,749,1110000,36
+LN197,Amit Sharma,Female,49,East,Education,Salaried,2025-01-28,Approved,335000.0,550000,779,1720000,60
+LN198,Simran Verma,Male,26,East,Personal,Salaried,2025-05-12,Closed,515000.0,490000,556,1040000,48
+LN199,Amit Kumar,Male,57,South,Business,Salaried,2025-04-10,Approved,485000.0,340000,802,670000,12
+LN200,Simran Singh,Female,40,West,Home,Self-Employed,2025-02-12,Approved,415000.0,920000,803,1820000,60
+LN011,Neha Singh,Female,31,West,Home,Business Owner,2025-03-29,Default,435000.0,640000,641,1590000,12
+LN026,Rahul Kumar,Female,27,South,Education,Salaried,2025-05-16,Default,805000.0,195000,689,1020000,60
+LN051,Kriti Verma,Female,21,West,Business,Salaried,2025-04-20,Approved,560000.0,810000,785,690000,48
+LN076,Amit Mishra,Female,42,West,Home,Self-Employed,2025-02-09,Default,780000.0,485000,712,1900000,72
+LN101,Arjun Sharma,Male,38,East,Education,Self-Employed,2025-06-18,Approved,280000.0,720000,755,470000,24
